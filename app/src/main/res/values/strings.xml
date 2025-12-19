@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Flood Rescue App</string>
+    <string name="app_tagline">Save Lives Together</string>
+    <string name="version_info">Version 1.0</string>
+    <string name="app_logo">App Logo</string>
+
+    <!-- Login -->
+    <string name="welcome_back">Welcome Back</string>
+    <string name="login_subtitle">Login to continue</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+    <string name="register">Register</string>
+
+    <!-- Register -->
+    <string name="create_account">Create Account</string>
+    <string name="register_subtitle">Join the rescue network</string>
+    <string name="full_name">Full Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="select_role">Select Your Role</string>
+    <string name="victim">Victim</string>
+    <string name="rescue_team">Rescue Team</string>
+    <string name="already_have_account">Already have an account?</string>
+
+    <!-- Main Activity -->
+    <string name="welcome">Welcome</string>
+    <string name="status_safe">Status: Safe</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="report_location">Report My Location</string>
+    <string name="report_location_desc">Share your GPS location with rescue teams</string>
+    <string name="view_map">View Map</string>
+    <string name="view_map_desc">See your location and safe zones</string>
+    <string name="emergency">Emergency</string>
+    <string name="send_sos">Send SOS</string>
+    <string name="send_sos_desc">Send emergency SMS to your contacts</string>
+    <string name="emergency_contacts">Emergency Contacts</string>
+    <string name="emergency_contacts_desc">Manage your emergency contacts</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_logout">Logout</string>
+
+    <!-- Permissions -->
+    <string name="location_permission_required">Location permission is required to report your position</string>
+    <string name="sms_permission_required">SMS permission is required to send emergency messages</string>
+
+    <!-- Messages -->
+    <string name="location_reported">Location reported successfully!</string>
+    <string name="sos_sent">SOS messages sent!</string>
+    <string name="no_internet">No internet connection</string>
+    <string name="offline_mode">Offline Mode - Data will sync when online</string>
+    <string name="enable_gps">Please enable GPS</string>
+    <string name="default_web_client_id">221287194837-ihkenlpdpfc7pd83kha6unntsl1ddh7o.apps.googleusercontent.com</string>
+
+
+    <!-- Profile -->
+    <string name="profile">Profile</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="manage_contacts">Manage Emergency Contacts</string>
+    <string name="logout">Logout</string>
+
+    <!-- Emergency Contacts -->
+    <string name="contact_1">Emergency Contact 1</string>
+    <string name="contact_2">Emergency Contact 2</string>
+    <string name="contact_3">Emergency Contact 3</string>
+    <string name="save_contacts">Save Contacts</string>
+
+    <!-- Rescue Dashboard -->
+    <string name="total_reports">Total Reports</string>
+    <string name="pending_reports">Pending</string>
+    <string name="rescued_reports">Rescued</string>
+    <string name="filter_all">All Reports</string>
+    <string name="filter_pending">Pending Only</string>
+    <string name="filter_rescued">Rescued Only</string>
+    <string name="refresh">Refresh</string>
+    <string name="mark_as_rescued">Mark as Rescued</string>
+    <string name="victim_details">Victim Details</string>
+    <string name="call">Call</string>
+    <string name="close">Close</string>
+</resources>

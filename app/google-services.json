@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "221287194837",
+    "firebase_url": "https://floodrescueapp-default-rtdb.firebaseio.com",
+    "project_id": "floodrescueapp",
+    "storage_bucket": "floodrescueapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:221287194837:android:35e3d1c07130a9f4b5425c",
+        "android_client_info": {
+          "package_name": "com.example.floodrescueapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "221287194837-4mlrsd991qe5eeu4d81e5joejmmgf20s.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.floodrescueapp",
+            "certificate_hash": "f7ce9300956fe67b4217311e3c5d1a7078c77136"
+          }
+        },
+        {
+          "client_id": "221287194837-ihkenlpdpfc7pd83kha6unntsl1ddh7o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBirBe1OaH81HCFh454HfLDqkMQQWsIS4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "221287194837-ihkenlpdpfc7pd83kha6unntsl1ddh7o.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

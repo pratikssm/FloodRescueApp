@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#FF5722</color>
+    <color name="primary_dark">#E64A19</color>
+    <color name="primary_light">#FF8A65</color>
+
+    <!-- Accent Colors -->
+    <color name="accent">#FFC107</color>
+    <color name="accent_dark">#FFA000</color>
+
+    <!-- Background Colors -->
+    <color name="background_dark">#121212</color>
+    <color name="card_background">#1E1E1E</color>
+    <color name="input_background">#2C2C2C</color>
+
+    <color name="teal_700">#00796B</color> <!-- Primary color -->
+    <color name="teal_200">#B2DFDB</color> <!-- Lighter shade for ripple -->
+    <color name="light_gray">#F5F5F5</color> <!-- Card background -->
+    <color name="dark_gray">#212121</color> <!-- Text color -->
+    <!-- Text Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#9E9E9E</color>
+    <color name="text_hint">#757575</color>
+
+    <!-- Status Colors -->
+    <color name="success">#4CAF50</color>
+    <color name="danger">#F44336</color>
+    <color name="warning">#FF9800</color>
+    <color name="info">#2196F3</color>
+
+    <!-- Pending/Rescued Colors -->
+    <color name="pending_color">#FF5722</color>
+    <color name="rescued_color">#4CAF50</color>
+
+    <!-- Black -->
+    <color name="black">#000000</color>
+</resources>
